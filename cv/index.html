@@ -26,7 +26,6 @@
   .contact-row span:first-child::before { display: none; }
   .header-photo { width: 105px; height: 105px; border-radius: 50%; overflow: hidden; flex-shrink: 0; border: 2px solid var(--c-line); background: var(--c-tag-bg); display: flex; align-items: center; justify-content: center; }
   .header-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .header-photo .placeholder { font-size: 11px; color: var(--c-muted); text-align: center; line-height: 1.3; padding: 4px; }
   .section { margin-top: 13px; }
   .section-title { font-size: var(--fs-section); font-weight: 700; text-transform: uppercase; letter-spacing: 1.5px; color: var(--c-accent); border-bottom: 1.5px solid var(--c-accent); padding-bottom: 3px; margin-bottom: 8px; }
   .entry { margin-bottom: 8px; }
@@ -92,10 +91,7 @@
       </div>
     </div>
     <div class="header-photo">
-      <!-- ✏️ Replace the src below with the path to your photo, e.g. src="photo.png" -->
-      <img src="../src/images/portrait.png" alt="Ehsan Pajouheshgar"
-           onerror="this.style.display='none'; this.parentElement.querySelector('.placeholder').style.display='block';">
-      <div class="placeholder" style="display:none;">Replace<br><b>photo.png</b><br>with your image</div>
+      <img src="../images/portrait.png" alt="Ehsan Pajouheshgar">
     </div>
   </header>
 
